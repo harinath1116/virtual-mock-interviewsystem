@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartMock Interview</title>
+</head>
+<body>
+    <h1>Mock Interview</h1>
+    <div id="question"></div>
+    <video id="video" autoplay muted></video>
+    <button onclick="startRecording()">Start Recording</button>
+    <button onclick="stopRecording()">Stop & Save</button>
+
+    <script id="questions-data" type="application/json">{{ questions|tojson|safe }}</script>
+    <script>
+        var questions = JSON.parse(document.getElementById('questions-data').textContent);
+        let index = 0;
+        const questionDiv = document.getElementById("question");
+        const video = document.getElementById("video");
+
+        function loadNextQuestion() {
+            if (index < questions.length) {
+                questionDiv.innerHTML = `<h3>Q${index+1}: ${questions[index]}</h3>`;
+                index++;
+            } else {
+                questionDiv.innerHTML = "<strong>Interview Complete</strong>";
+            }
+        }
+
+        navigator.mediaDevices.getUserMedia({ video: true, audio: true })
+            .then(stream => {
+                video.srcObject = stream;
+            });
+
+        function startRecording() {
+            loadNextQuestion();
+            // TODO: connect to MediaRecorder
+            alert("Recording started...");
+        }
+
+        function stopRecording() {
+            // TODO: Stop and save video per question
+            loadNextQuestion();
+            alert("Recording stopped & saved.");
+        }
+    </script>
+</body>
+</html> 

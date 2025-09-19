@@ -1,0 +1,52 @@
+John Doe
+Software Developer
+
+Contact Information:
+Email: john.doe@email.com
+Phone: (555) 123-4567
+Location: New York, NY
+
+Summary:
+Experienced software developer with 3 years of experience in web development, specializing in Python, Django, and React. Passionate about creating scalable applications and solving complex problems.
+
+Skills:
+- Programming Languages: Python, JavaScript, Java, SQL
+- Web Technologies: Django, React, HTML, CSS, Node.js
+- Databases: MySQL, PostgreSQL, MongoDB
+- Cloud & DevOps: AWS, Docker, Git, Jenkins
+- Other: REST APIs, GraphQL, Microservices, Agile
+
+Experience:
+Software Developer - TechCorp Inc.
+January 2021 - Present
+- Developed and maintained web applications using Python and Django
+- Built responsive frontend interfaces with React and JavaScript
+- Implemented REST APIs and database optimization
+- Collaborated with cross-functional teams using Agile methodology
+- Reduced application load time by 40% through database optimization
+
+Junior Developer - StartupXYZ
+June 2020 - December 2020
+- Assisted in developing e-commerce platform
+- Worked with SQL databases and API integration
+- Participated in code reviews and testing
+
+Projects:
+E-commerce Platform
+- Built a full-stack e-commerce application using Django and React
+- Implemented user authentication, payment processing, and inventory management
+- Handled 10,000+ concurrent users with optimized database queries
+
+Task Management API
+- Developed RESTful API for task management system
+- Used Python, Django REST Framework, and PostgreSQL
+- Implemented JWT authentication and role-based access control
+
+Education:
+Bachelor of Science in Computer Science
+University of Technology
+Graduated: May 2020
+
+Certifications:
+- AWS Certified Developer Associate
+- Django Web Development Certification 
